@@ -1,4 +1,4 @@
-# gas-price-data — 경남 주유소 유가 캐시
+# gas--price--data — 경남 주유소 유가 캐시
 
 한국석유공사 **오피넷(Opinet) 무료 오픈 API**로 경남 18개 시·군의 최저가 주유소 목록을 모아 두는 공개 데이터 저장소입니다.
 비영리 목적의 경남 지역 주유소 최저가 비교 앱(`주유소 최저가` / 패키지 `com.pickleapps.gaspricefinder`)이 이 파일을 읽습니다.
@@ -19,7 +19,7 @@
 앱의 기본 원격 캐시 URL:
 
 ```
-https://raw.githubusercontent.com/kim1490/gas-price-data/main/data/gyeongnam-prices.json
+https://raw.githubusercontent.com/kim1490/gas--price--data/main/data/gyeongnam-prices.json
 ```
 
 ## 데이터 구조 (`data/gyeongnam-prices.json`)
@@ -80,12 +80,12 @@ python3 -m unittest tests/test_fetch_opinet.py              # 오프라인 단�
 ## 처음 저장소를 만들 때 (관리자용)
 
 ```bash
-gh repo create kim1490/gas-price-data --public --description "경남 지역 오피넷 유가 정보 캐시 (비영리, 출처: 한국석유공사 오피넷)"
+gh repo create kim1490/gas--price--data --public --description "경남 지역 오피넷 유가 정보 캐시 (비영리, 출처: 한국석유공사 오피넷)"
 git init -b main && git add . && git commit -m "init: Opinet Gyeongnam gas price cache"
-git remote add origin https://github.com/kim1490/gas-price-data.git && git push -u origin main
+git remote add origin https://github.com/kim1490/gas--price--data.git && git push -u origin main
 # 금고의 키를 환경변수로 읽어 stdin 으로만 전달 (값은 출력/파일에 남기지 않는다)
-printf '%s' "$OPINET_API_KEY" | gh secret set OPINET_API_KEY --repo kim1490/gas-price-data
-gh workflow run update-opinet.yml --repo kim1490/gas-price-data
+printf '%s' "$OPINET_API_KEY" | gh secret set OPINET_API_KEY --repo kim1490/gas--price--data
+gh workflow run update-opinet.yml --repo kim1490/gas--price--data
 ```
 
 ## 범위와 한계
