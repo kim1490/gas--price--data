@@ -1,0 +1,29 @@
+
+                                
+
+ 
+{"RESULT": 
+{"OIL":[ 
+      
+ 
+{"UNI_ID":"A0028152","POLL_DIV_CO":"GSC","GPOLL_DIV_CO":"   ","OS_NM":"삼화주유소","VAN_ADR":"경남 함안군 가야읍 검암리 1053","NEW_ADR":"경남 함안군 가야읍 말산로 100","TEL":"055-585-0090","SIGUNCD":"0923","LPG_YN":"N","MAINT_YN":"N","CAR_WASH_YN":"Y","KPETRO_YN":"N","CVS_YN":"N","GOOD_YN":"N","GOOD_YN5":"N","GIS_X_COOR":438184.00000,"GIS_Y_COOR":297352.00000,"OIL_PRICE":[    	
+		     
+{"PRODCD":"D047","PRICE":1865,"TRADE_DT":"20261224","TRADE_TM":"192049"},             
+		
+	   	     
+{"PRODCD":"B027","PRICE":1885,"TRADE_DT":"20261224","TRADE_TM":"182903"},             
+		
+	   	     
+{"PRODCD":"B034","PRICE":2459,"TRADE_DT":"20261224","TRADE_TM":"185315"},             
+		
+	   	     
+{"PRODCD":"C004","PRICE":1600,"TRADE_DT":"20261224","TRADE_TM":"163947"}             
+		
+	   	
+	   	
+	   	
+		
+		]}		   	  
+                                      
+                                              
+]} }
